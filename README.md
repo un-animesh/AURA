@@ -1,161 +1,156 @@
-# 🌾 AURA – Autonomous Unified Rural Agriculture
+# 🌾 AURA — Autonomous Unified Rural Agriculture
 
 > **AI-driven autonomous systems to modernize and unify rural farming operations.**
 
-AURA (Autonomous Unified Rural Agriculture) is an intelligent agriculture platform designed to empower farmers through automation, real-time monitoring, and data-driven decision-making. By integrating IoT, AI, cloud connectivity, and embedded systems, AURA aims to increase productivity, reduce resource wastage, and promote sustainable farming practices.
+AURA (Autonomous Unified Rural Agriculture) is an intelligent agriculture platform designed to empower farmers through automation, real-time monitoring, and data-driven decision-making.
 
-This project was **pitched at Idea Tribe 2025**, organized by **Jharkhand University of Technology (JUT), JUT-CIIE, Jharkhand Entrepreneur Association, and TexMin**, where I served as the **Team Leader of Team Green Bites**.
+By integrating **IoT, AI, cloud connectivity, and embedded systems**, AURA aims to improve agricultural productivity, reduce resource wastage, and promote sustainable farming practices.
+
+The project was pitched at **Idea Tribe 2025**, organized by **Jharkhand University of Technology (JUT), JUT-CIIE, Jharkhand Entrepreneur Association, and TexMin**, where I served as the **Team Leader of Team Green Bites**.
 
 ---
 
-# 🚀 Vision
+## 🚀 Vision
 
 To build a unified smart agriculture ecosystem that enables farmers to monitor, automate, and optimize farming operations using affordable embedded systems and artificial intelligence.
 
----
+## 🎯 Objectives
 
-# 🎯 Objectives
-
-* Smart environmental monitoring
-* Automated irrigation control
-* Warehouse condition monitoring
-* AI-assisted crop recommendations
-* Real-time IoT dashboard
-* Remote monitoring through Wi-Fi
-* Sustainable water and energy management
-* Improve agricultural productivity
+- Smart environmental monitoring
+- Automated irrigation control
+- Warehouse condition monitoring
+- AI-assisted crop recommendations
+- Real-time IoT dashboard
+- Remote monitoring through Wi-Fi
+- Sustainable water and energy management
+- Improved agricultural productivity
 
 ---
 
-# ✨ Features
+## ✨ Key Features
 
-## 🌱 Smart Farming
+### 🌱 Smart Farming
 
-* Soil moisture monitoring
-* Temperature and humidity sensing
-* Automated irrigation
-* Water pump control
-* Weather monitoring
-* Crop health monitoring
+- Soil moisture monitoring
+- Temperature and humidity sensing
+- Automated irrigation
+- Water pump control
+- Weather monitoring
+- Crop health monitoring
 
----
+### 📦 Warehouse Monitoring
 
-## 📦 Warehouse Monitoring
+- Storage temperature monitoring
+- Humidity monitoring
+- Warehouse capacity estimation
+- Inventory level monitoring
 
-* Storage temperature monitoring
-* Humidity monitoring
-* Warehouse capacity estimation
-* Inventory level monitoring
+### 🤖 AI Assistance
 
----
+- Intelligent crop recommendations
+- Farming insights
+- Data-driven decision support
+- Future-ready AI integration
 
-## 🤖 AI Assistance
+### 🌐 IoT Dashboard
 
-* Intelligent crop recommendations
-* Farming insights
-* Data-driven decision support
-* Future-ready AI integration
-
----
-
-## 🌐 IoT Dashboard
-
-* Live sensor monitoring
-* Real-time device status
-* Motor control
-* Environmental analytics
-* Mobile-friendly interface
+- Live sensor monitoring
+- Real-time device status
+- Motor control
+- Environmental analytics
+- Mobile-friendly interface
 
 ---
 
-# 🛠 Hardware
+## 🛠️ Hardware Components
 
-* ESP8266 NodeMCU
-* DHT11 Temperature & Humidity Sensor
-* Soil Moisture Sensor
-* Ultrasonic Sensor
-* Fire Sensor
-* Relay Module
-* Water Pump
-* Breadboard
-* Power Supply
+| Component | Purpose |
+|---|---|
+| ESP8266 NodeMCU | Embedded controller and connectivity |
+| DHT11 | Temperature and humidity sensing |
+| Soil Moisture Sensor | Soil moisture monitoring |
+| Ultrasonic Sensor | Distance and level measurement |
+| Fire Sensor | Fire detection |
+| Relay Module | Electrical load switching |
+| Water Pump | Irrigation control |
+| Breadboard | Circuit prototyping |
+| Power Supply | Hardware power source |
 
----
+## 💻 Software Stack
 
-# 💻 Software Stack
+### Embedded Systems
+- Embedded C++
+- Arduino IDE
+- ESP8266 Core
 
-## Embedded
+### Web Development
+- HTML5
+- CSS3
+- JavaScript
+- PHP
 
-* Embedded C++
-* Arduino IDE
-* ESP8266 Core
+### Database
+- MariaDB
 
-## Web
+### Server
+- Apache (LAMP Stack)
 
-* HTML5
-* CSS3
-* JavaScript
-* PHP
+## 📡 Communication Technologies
 
-## Database
-
-* MariaDB
-
-## Server
-
-* Apache (LAMP)
-
----
-
-# 📡 Communication
-
-* Wi-Fi
-* HTTP
-* REST API
-* JSON
+- Wi-Fi
+- HTTP
+- REST API
+- JSON
 
 ---
 
-# 🧠 System Architecture
+## 🧠 System Architecture
+
+AURA connects physical agricultural infrastructure with a centralized digital monitoring and control platform.
 
 ```text
-Sensors
-   │
-   ▼
-ESP8266 NodeMCU
-   │
-   ▼
-Wi-Fi Network
-   │
-   ▼
-PHP API Server
-   │
-   ▼
-MariaDB Database
-   │
-   ▼
-Web Dashboard
-   │
-   ▼
-Farmer
+       Physical Environment
+                │
+                ▼
+             Sensors
+                │
+                ▼
+         ESP8266 NodeMCU
+                │
+                ▼
+           Wi-Fi Network
+                │
+                ▼
+           PHP API Server
+                │
+                ▼
+          MariaDB Database
+                │
+                ▼
+           Web Dashboard
+                │
+                ▼
+              Farmer
 ```
 
----
-
-# 📊 Modules
-
-* Environmental Monitoring
-* Smart Irrigation
-* Warehouse Management
-* Fire Detection
-* Water Level Monitoring
-* IoT Dashboard
-* AI Recommendation Engine
-* Data Logging
+The architecture enables sensor data collection, backend processing, database storage, and visualization through the web dashboard.
 
 ---
 
-# 📂 Project Structure
+## 📊 System Modules
+
+- Environmental Monitoring
+- Smart Irrigation
+- Warehouse Management
+- Fire Detection
+- Water Level Monitoring
+- IoT Dashboard
+- AI Recommendation Engine
+- Data Logging
+
+---
+
+## 📂 Project Structure
 
 ```text
 AURA/
@@ -180,86 +175,99 @@ AURA/
 
 ---
 
-# ⚙️ Technologies Used
+## ⚙️ Technologies & Engineering Domains
 
-* Embedded Systems
-* Internet of Things (IoT)
-* Smart Agriculture
-* Artificial Intelligence
-* Web Development
-* Cloud Communication
-* Embedded Networking
-
----
-
-# 📈 Future Roadmap
-
-* Machine Learning-based crop prediction
-* Computer vision for disease detection
-* ESP32 camera integration
-* MQTT communication
-* LoRaWAN support
-* Mobile application
-* Solar-powered deployment
-* Edge AI implementation
-* Predictive analytics
-* Multi-farm monitoring
+- Embedded Systems
+- Internet of Things (IoT)
+- Smart Agriculture
+- Artificial Intelligence
+- Web Development
+- Cloud Communication
+- Embedded Networking
+- Cyber-Physical Systems
 
 ---
 
-# 🏆 Achievement
+## 📈 Future Roadmap
 
-Presented at **Idea Tribe 2025** under the team **Green Bites**.
+The following capabilities represent the planned development direction of AURA:
+
+- Machine Learning-based crop prediction
+- Computer vision for disease detection
+- ESP32 camera integration
+- MQTT communication
+- LoRaWAN support
+- Dedicated mobile application
+- Solar-powered deployment
+- Edge AI implementation
+- Predictive analytics
+- Multi-farm monitoring
+
+---
+
+## 🏆 Achievement — Idea Tribe 2025
+
+AURA was presented at **Idea Tribe 2025** under the team **Green Bites**.
 
 **Role:** Team Leader
 
-**Event Partners**
-
-* Jharkhand University of Technology (JUT)
-* JUT-CIIE
-* Jharkhand Entrepreneur Association
-* TexMin
-
----
-
-# 👨‍💻 My Contribution
-
-* System Architecture
-* Embedded Firmware Development
-* Hardware Integration
-* IoT Dashboard Development
-* Backend Development
-* Sensor Interfacing
-* Web Development
-* Project Leadership
-* Idea Pitching
-* Prototype Development
+**Event Partners:**
+- Jharkhand University of Technology (JUT)
+- JUT-CIIE
+- Jharkhand Entrepreneur Association
+- TexMin
 
 ---
 
-# 📸 Demonstration
+## 👨‍💻 My Contributions
 
-You can add:
+As the team leader and developer, my contributions included:
 
-* Prototype Images
-* Dashboard Screenshots
-* Circuit Diagram
-* Architecture Diagram
-* Demo Video
-* Pitch Presentation
+- System Architecture
+- Embedded Firmware Development
+- Hardware Integration
+- IoT Dashboard Development
+- Backend Development
+- Sensor Interfacing
+- Web Development
+- Project Leadership
+- Idea Pitching
+- Prototype Development
 
 ---
 
-# 📜 License
+## 📸 Demonstration & Documentation
+
+Project documentation and demonstrations can include:
+
+- Prototype Images
+- Dashboard Screenshots
+- Circuit Diagrams
+- System Architecture Diagrams
+- Demonstration Videos
+- Pitch Presentation
+
+---
+
+## 📜 License
 
 This project is intended for educational, research, and prototype development purposes.
 
 ---
 
-# 👤 Author
+## 👤 Author
 
-Animesh
+**Animesh Kumar**  
+Cyber-Physical Systems Developer
 
-- Portfolio:  [Link](https://un-animesh.vercel.app)
-- LinkedIn: [Link](https://www.linkedin.com/in/un-animesh/)
-- GitHub: [Link](https://github.com/unanimesh)
+- **Portfolio:** https://un-animesh.vercel.app/
+- **LinkedIn:** https://www.linkedin.com/in/un-animesh/
+- **GitHub:** https://github.com/un-animesh
+
+---
+
+<p align="center">
+  <b>🌱 Connecting Agriculture with Intelligent Technology.</b>
+  <br>
+  Building practical solutions for smarter and more sustainable farming.
+</p>
